@@ -9,6 +9,7 @@ Most of what I build ends up here. A few of the projects:
 - [Dependency Explorer](https://github.com/NimbusSage/librenms-dependency-explorer): a LibreNMS plugin that shows device dependencies as an interactive graph with blast radius per device. MIT.
 - [RRD Ops](https://github.com/NimbusSage/librenms-rrd-ops): a LibreNMS plugin for rrdcached health and safe RRD file work, including finding orphaned and stale data, renaming devices with rollback, and quarantining files. MIT.
 - [CodeTrain](https://codetrain.ai): a Socratic AI coding tutor where you write every line. The tutor sets steps, asks questions and reviews the work.
+- [CodeTrain Open Skill](https://github.com/InferHaven/agent-skills): a Socratic coding tutor that runs inside the learner's own coding agent, tested in Claude Code and OpenCode. No account, nothing sent to CodeTrain. Apache 2.0.
 - [Bulkhead](https://github.com/InferHaven/bulkhead): a source-available, self-hostable Docker stack for AI coding with local models through Ollama.
 - [InferHaven research](https://github.com/InferHaven/research): our first study asks how often an AI tutor hands over a working answer when a learner pushes for one. 8 models, 12 exercises, 768 graded replies. Code, data and every raw reply are public.
 - [Live backhaul link status for mymate](https://github.com/AthenaNetworks/mymate/pull/95): a contribution to AthenaNetworks' open-source network monitor, merged December 2026.
